@@ -46,3 +46,16 @@ The data pixel has the values of R = 255, G = 128, B = 128.
 Which means that pixel below the data pixel has the brightness of 100% and two pixels below will have the brightness of ~50%
 
 ### Example 6:
+![image](https://github.com/user-attachments/assets/ca94f3e4-d5c8-41e5-9c71-a8d8bf9df08c)
+
+It's just like an example #1, but with custom colors.
+You need to set here the pixels you want to brighten.
+In my case, it's 
+
+
+***
+
+![image](https://github.com/user-attachments/assets/ecfc5abc-13e9-4f3b-9a46-d76180f1f435)
+
+An example from a real skin.
+We use here the 
