@@ -61,7 +61,7 @@ In my case, it's icy-blue. That means that every pixel of that color, will be 10
 Now we use multiple columns.
 The data pixels are setting values only for the pixels below them.
 That means that blue data pixel sets the brightness of the color only in its column.
-The magenta data pixel, for the color right below, and the color 3 tiles below **in the same column where the magenta data pixel is**, and etc with the rest of the data pixels.
+The magenta data pixel, for the color right below, and the color 3 tiles below **in the same column where the magenta data pixel is**, etc. with the rest of the data pixels.
 
 
 ### Final Example:
@@ -93,8 +93,8 @@ In game:
 
 # Conclusion
 
-In the end, when you understand the data pixels and how to set them right, it will be difficult to make something look good from the first try. So i recomend to use a mod for faster skin swaping.
-mods which i use for swaping skins:
+In the end, when you understand the data pixels and how to set them right, it will be difficult to make something look good from the first try. So i recommend to use a mod for faster skin swapping.
+mods which i use for swapping skins:
 - [Essential](https://modrinth.com/mod/essential)
 - [SkinRestorer](https://modrinth.com/mod/skinrestorer)
 
