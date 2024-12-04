@@ -2,8 +2,15 @@
 Basically this thing works on the pixels with the same color.
 That means that you need to specify pixels color and the intensity for its shining.
 
+***
+
 The colors are set in this region of your texture file (the regions marked in red, green and blue are for color picking):
+
+
+
 ![wer to set de colours](https://cdn.modrinth.com/data/cached_images/d1c9ebe408ae610bd3442d21a9dff80625792c05.png)
+
+***
 
 For setting the shining values, you need to use these spaces:
 
@@ -16,6 +23,11 @@ And The Blue value is used in the last one.
 
 Here is an example from one of my skins explaining a little bit more about the shining values:
 ![example for de shining setting](https://cdn.modrinth.com/data/cached_images/795aa511fc3ab918fcc0edcd15411415341ffaa5.png)
+
+if you did not get that, follow this [page about the data pixels](https://github.com/LevAlTru/shiny-players/wiki/More-about-the-data-pixels-and-how-to-set-them-right)
+
+
+***
 
 After you have setup everything (or you can do it before everything i don't care if it works) you need to set this pixel at coordinates 56, 7 (counting from the left-up corner) to color known as 'BA24FF' (which is hex values of the color):
 
