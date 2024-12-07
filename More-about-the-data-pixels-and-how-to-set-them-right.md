@@ -97,5 +97,3 @@ In the end, when you understand the data pixels and how to set them right, it wi
 mods which i use for swapping skins:
 - [Essential](https://modrinth.com/mod/essential)
 - [SkinRestorer](https://modrinth.com/mod/skinrestorer)
-
-Anyway good luck bye bye draw good skins (by the way you can share them in issues, there's a tag for that :3)
