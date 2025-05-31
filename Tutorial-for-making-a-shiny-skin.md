@@ -1,4 +1,8 @@
 
+![image](https://github.com/user-attachments/assets/cd6cdc18-ca5f-457f-bc82-94d9bd25d917)
+
+
+
 Basically this thing works on the pixels with the same color.
 That means that you need to specify pixels color and the intensity for its shining.
 
