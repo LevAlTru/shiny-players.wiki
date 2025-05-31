@@ -1,0 +1,1 @@
+[The Guide](https://github.com/LevAlTru/shiny-players/wiki/Guide-how-to-skin)
