@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/cd6cdc18-ca5f-457f-bc82-94d9bd25d917)
+
+
+
 # The Guide
 
 As a reminder, these are the data pixels place:
